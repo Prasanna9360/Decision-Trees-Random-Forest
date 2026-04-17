@@ -99,9 +99,10 @@ Decision-Trees-Random-Forest/
 
 ## 📈 Model Performance
 
-- Decision Tree Accuracy: **(your value)**
-- Random Forest Accuracy: **(your value)**
-- Cross Validation Score: **(your value)**
+- Decision Tree Accuracy: **0.9853658536585366**
+- Random Forest Accuracy: **0.9853658536585366**
+- Cross Validation Score: **[1.         1.         1.         1.         0.98536585]**
+- Mean Accuracy: **0.9970731707317073**
 
 ---
 
